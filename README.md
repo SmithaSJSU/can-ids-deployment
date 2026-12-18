@@ -1,4 +1,5 @@
 # CAN IDS Deployment Study
+![CI](https://github.com/SmithaSJSU/can-ids-deployment/actions/workflows/ci.yml/badge.svg
 
 **Deploying a CAN intrusion detector on a new vehicle: calibration data and embedded cost**
 
