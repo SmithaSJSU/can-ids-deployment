@@ -1,0 +1,28 @@
+# Datasets and outputs stay out of git
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Fuzzing artifacts
+crash-*
+leak-*
+timeout-*
+fuzz/corpus/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
